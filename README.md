@@ -9,7 +9,7 @@
   <p align="center">
     <strong>Web Developer & Systems Administrator (ASIR + DAW)</strong><br>
     <em>Specializing in Artificial Intelligence, Big Data & Cloud Infrastructure</em><br><br>
-    <em>"Passionate professional committed to continuous learning, focused on quality and delivering excellence in every project, while staying up-to-date with the latest trends and technologies."</em>
+    <em>"Web developer & sysadmin. I build web apps, automate infrastructure, and work with data and AI."</em>
   </p>
 </div>
 
